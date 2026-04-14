@@ -1,4 +1,4 @@
-package com.best-subsequence;
+package com.bestsubsequence;
 
 import junit.framework.Test;
 import junit.framework.TestCase;
